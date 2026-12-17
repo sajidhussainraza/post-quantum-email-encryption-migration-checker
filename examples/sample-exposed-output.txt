@@ -1,0 +1,50 @@
+Post Quantum Email Encryption Migration Checker
+===============================================
+Organization: Example Organization
+Score: 47.7/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - mail-system-1: 44.0/100 (critical)
+  - mail-system-2: 56.0/100 (high)
+  - mail-system-3: 44.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] mail-system-1: Email crypto not inventoried
+  Unknown S/MIME and PGP usage cannot be migrated.
+  Fix: Inventory algorithms, keys and encrypted flows.
+[CRITICAL] mail-system-2: Gateway lacks post-quantum support
+  Gateways that cannot negotiate PQC pin the estate to classical.
+  Fix: Confirm gateway roadmap for ML-KEM hybrid encryption.
+[CRITICAL] mail-system-3: Email crypto not inventoried
+  Unknown S/MIME and PGP usage cannot be migrated.
+  Fix: Inventory algorithms, keys and encrypted flows.
+[HIGH] mail-system-1: Archive re-encryption not planned
+  Stored mail stays decryptable by future quantum attack.
+  Fix: Plan re-encryption or re-wrapping of archives.
+[HIGH] mail-system-1: Interoperability not tested
+  Partner gateways reject unfamiliar algorithms silently.
+  Fix: Test hybrid mail exchange with key partners.
+[HIGH] mail-system-2: Key discovery not ready
+  New key types fail without directory support.
+  Fix: Test certificate and key discovery for PQC keys.
+[HIGH] mail-system-3: Archive re-encryption not planned
+  Stored mail stays decryptable by future quantum attack.
+  Fix: Plan re-encryption or re-wrapping of archives.
+[HIGH] mail-system-3: Interoperability not tested
+  Partner gateways reject unfamiliar algorithms silently.
+  Fix: Test hybrid mail exchange with key partners.
+[MEDIUM] mail-system-1: Client support not verified
+  Desktop and mobile clients lag gateway capability.
+  Fix: Verify client support across the device estate.
+[MEDIUM] mail-system-2: Fallback policy not defined
+  Silent classical fallback removes the protection.
+  Fix: Define and alert on classical-only fallback.
+[MEDIUM] mail-system-3: Client support not verified
+  Desktop and mobile clients lag gateway capability.
+  Fix: Verify client support across the device estate.
+[LOW] mail-system-2: Migration timeline not documented
+  Undated mail migration slips past archive risk.
+  Fix: Document phases, owners and dates.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

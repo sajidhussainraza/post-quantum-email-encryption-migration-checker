@@ -1,0 +1,125 @@
+{
+  "tool": "post-quantum-email-encryption-migration-checker",
+  "version": "1.0.0",
+  "title": "Post Quantum Email Encryption Migration Checker",
+  "organization": "Example Organization",
+  "score": 47.7,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "mail-system-1",
+      "score": 44.0,
+      "label": "critical"
+    },
+    {
+      "id": "mail-system-2",
+      "score": 56.0,
+      "label": "high"
+    },
+    {
+      "id": "mail-system-3",
+      "score": 44.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "mail-system-1",
+      "id": "email_crypto_inventoried",
+      "title": "Email crypto not inventoried",
+      "detail": "Unknown S/MIME and PGP usage cannot be migrated.",
+      "fix": "Inventory algorithms, keys and encrypted flows."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-system-2",
+      "id": "gateway_pqc_support",
+      "title": "Gateway lacks post-quantum support",
+      "detail": "Gateways that cannot negotiate PQC pin the estate to classical.",
+      "fix": "Confirm gateway roadmap for ML-KEM hybrid encryption."
+    },
+    {
+      "severity": "critical",
+      "subject": "mail-system-3",
+      "id": "email_crypto_inventoried",
+      "title": "Email crypto not inventoried",
+      "detail": "Unknown S/MIME and PGP usage cannot be migrated.",
+      "fix": "Inventory algorithms, keys and encrypted flows."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-system-1",
+      "id": "archive_reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Stored mail stays decryptable by future quantum attack.",
+      "fix": "Plan re-encryption or re-wrapping of archives."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-system-1",
+      "id": "interop_tested",
+      "title": "Interoperability not tested",
+      "detail": "Partner gateways reject unfamiliar algorithms silently.",
+      "fix": "Test hybrid mail exchange with key partners."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-system-2",
+      "id": "key_discovery_ready",
+      "title": "Key discovery not ready",
+      "detail": "New key types fail without directory support.",
+      "fix": "Test certificate and key discovery for PQC keys."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-system-3",
+      "id": "archive_reencryption_planned",
+      "title": "Archive re-encryption not planned",
+      "detail": "Stored mail stays decryptable by future quantum attack.",
+      "fix": "Plan re-encryption or re-wrapping of archives."
+    },
+    {
+      "severity": "high",
+      "subject": "mail-system-3",
+      "id": "interop_tested",
+      "title": "Interoperability not tested",
+      "detail": "Partner gateways reject unfamiliar algorithms silently.",
+      "fix": "Test hybrid mail exchange with key partners."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-system-1",
+      "id": "user_client_support",
+      "title": "Client support not verified",
+      "detail": "Desktop and mobile clients lag gateway capability.",
+      "fix": "Verify client support across the device estate."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-system-2",
+      "id": "fallback_policy_defined",
+      "title": "Fallback policy not defined",
+      "detail": "Silent classical fallback removes the protection.",
+      "fix": "Define and alert on classical-only fallback."
+    },
+    {
+      "severity": "medium",
+      "subject": "mail-system-3",
+      "id": "user_client_support",
+      "title": "Client support not verified",
+      "detail": "Desktop and mobile clients lag gateway capability.",
+      "fix": "Verify client support across the device estate."
+    },
+    {
+      "severity": "low",
+      "subject": "mail-system-2",
+      "id": "migration_timeline_documented",
+      "title": "Migration timeline not documented",
+      "detail": "Undated mail migration slips past archive risk.",
+      "fix": "Document phases, owners and dates."
+    }
+  ]
+}

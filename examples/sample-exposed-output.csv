@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,mail-system-1,email_crypto_inventoried,Email crypto not inventoried,Unknown S/MIME and PGP usage cannot be migrated.,"Inventory algorithms, keys and encrypted flows.",47.7,D,UNGUARDED
+critical,mail-system-2,gateway_pqc_support,Gateway lacks post-quantum support,Gateways that cannot negotiate PQC pin the estate to classical.,Confirm gateway roadmap for ML-KEM hybrid encryption.,47.7,D,UNGUARDED
+critical,mail-system-3,email_crypto_inventoried,Email crypto not inventoried,Unknown S/MIME and PGP usage cannot be migrated.,"Inventory algorithms, keys and encrypted flows.",47.7,D,UNGUARDED
+high,mail-system-1,archive_reencryption_planned,Archive re-encryption not planned,Stored mail stays decryptable by future quantum attack.,Plan re-encryption or re-wrapping of archives.,47.7,D,UNGUARDED
+high,mail-system-1,interop_tested,Interoperability not tested,Partner gateways reject unfamiliar algorithms silently.,Test hybrid mail exchange with key partners.,47.7,D,UNGUARDED
+high,mail-system-2,key_discovery_ready,Key discovery not ready,New key types fail without directory support.,Test certificate and key discovery for PQC keys.,47.7,D,UNGUARDED
+high,mail-system-3,archive_reencryption_planned,Archive re-encryption not planned,Stored mail stays decryptable by future quantum attack.,Plan re-encryption or re-wrapping of archives.,47.7,D,UNGUARDED
+high,mail-system-3,interop_tested,Interoperability not tested,Partner gateways reject unfamiliar algorithms silently.,Test hybrid mail exchange with key partners.,47.7,D,UNGUARDED
+medium,mail-system-1,user_client_support,Client support not verified,Desktop and mobile clients lag gateway capability.,Verify client support across the device estate.,47.7,D,UNGUARDED
+medium,mail-system-2,fallback_policy_defined,Fallback policy not defined,Silent classical fallback removes the protection.,Define and alert on classical-only fallback.,47.7,D,UNGUARDED
+medium,mail-system-3,user_client_support,Client support not verified,Desktop and mobile clients lag gateway capability.,Verify client support across the device estate.,47.7,D,UNGUARDED
+low,mail-system-2,migration_timeline_documented,Migration timeline not documented,Undated mail migration slips past archive risk.,"Document phases, owners and dates.",47.7,D,UNGUARDED

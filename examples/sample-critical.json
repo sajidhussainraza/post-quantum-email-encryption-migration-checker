@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "mail_systems": [
+    {
+      "id": "mail-system-1",
+      "criticality": "critical",
+      "email_crypto_inventoried": false,
+      "gateway_pqc_support": false,
+      "archive_reencryption_planned": false,
+      "key_discovery_ready": false,
+      "interop_tested": false,
+      "fallback_policy_defined": false,
+      "user_client_support": false,
+      "migration_timeline_documented": false
+    },
+    {
+      "id": "mail-system-2",
+      "criticality": "high",
+      "email_crypto_inventoried": false,
+      "gateway_pqc_support": false,
+      "archive_reencryption_planned": false,
+      "key_discovery_ready": false,
+      "interop_tested": false,
+      "fallback_policy_defined": false,
+      "user_client_support": false,
+      "migration_timeline_documented": false
+    },
+    {
+      "id": "mail-system-3",
+      "criticality": "medium",
+      "email_crypto_inventoried": false,
+      "gateway_pqc_support": false,
+      "archive_reencryption_planned": false,
+      "key_discovery_ready": false,
+      "interop_tested": false,
+      "fallback_policy_defined": false,
+      "user_client_support": false,
+      "migration_timeline_documented": false
+    }
+  ]
+}
